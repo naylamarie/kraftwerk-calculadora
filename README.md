@@ -1,16 +1,10 @@
 # Kraftwerk Calculadora Científica Web
 
-El diseño fue inspirado en la calculadora Casio fx-501P que aparece de forma ilustrativa en **"Pocket Calculator"**, el icónico track de Kraftwerk del álbum _Computer World_ (1981).
-
----
-
-## 🎛️ Inspiración
+El diseño fue inspirado en la calculadora Casio fx-501P que aparece de forma ilustrativa en **"Pocket Calculator"**, el icónico track de Kraftwerk del álbum _Computer World_ (1981). Este proyecto toma esa imagen como referencia visual directa.
 
 <p align="center">
   <img src="referencia.jpg" alt="Pocket Calculator" width="400"/>
 </p>
-
-"Pocket Calculator" es uno de los tracks más emblemáticos de _Computer World_ (1981), donde Kraftwerk celebra la calculadora de bolsillo como símbolo de la nueva era digital. Este proyecto toma esa imagen como referencia visual directa: la misma paleta amarillo/negro, la disposición de los botones en filas de 6 y 5 columnas, las etiquetas diminutas sobre cada tecla, y la tipografía monoespaciada de la pantalla LCD.
 
 ---
 
